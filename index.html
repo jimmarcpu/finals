@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jimmar Bayona | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Hero Section -->
+  <header class="hero">
+    <img src="assets/bayona.jpg" alt="Avatar" class="avatar">
+    <h1>Jimmar Bayona</h1>
+    <p class="location">Iloilo City, Philippines</p>
+    <p class="tagline">I build fast, clean web applications.</p>
+    <p class="description">
+      Full-time video editor & aspiring IT professional specializing in high-performance web apps and cloud-native architecture.
+    </p>
+    <div class="buttons">
+      <a href="#projects" class="btn">See My Work</a>
+      <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HERE" class="btn">LinkedIn</a>
+      <a href="https://github.com/YOUR-GITHUB-HERE" class="btn">GitHub</a>
+    </div>
+  </header>
+
+  <!-- Tech Stack -->
+  <section class="stack">
+    <span>React</span>
+    <span>Node.js</span>
+    <span>TypeScript</span>
+    <span>PostgreSQL</span>
+    <span>Cloudflare</span>
+    <span>Python</span>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects">
+    <h2>Selected Work</h2>
+    <div class="project">
+      <img src="assets/loading.png" alt="Project 1">
+      <h3>Project One</h3>
+      <p><strong>Tech Stack:</strong> React, Node.js, Cloudflare</p>
+      <p><strong>Problem:</strong> Slow-loading e-commerce site.<br>
+         <strong>Solution:</strong> Optimized frontend + CDN caching for 95% faster load times.</p>
+      <a href="https://demo-link.com" target="_blank">Live Demo</a>
+    </div>
+    <div class="project">
+      <img src="assets/data.png alt="Project 2">
+      <h3>Project Two</h3>
+      <p><strong>Tech Stack:</strong> TypeScript, PostgreSQL</p>
+      <p><strong>Problem:</strong> Complex database queries.<br>
+         <strong>Solution:</strong> Designed scalable schema + indexing for high-traffic workloads.</p>
+    </div>
+    <div class="project">
+      <img src="assets/contatct.png" alt="Project 3">
+      <h3>Project Three</h3>
+      <p><strong>Tech Stack:</strong> Python, Cloudflare Workers</p>
+      <p><strong>Problem:</strong> Spam contact form.<br>
+         <strong>Solution:</strong> Built serverless backend with validation + rate limiting.</p>
+    </div>
+  </section>
+
+  <!-- Resume -->
+  <section class="resume">
+    <h2>Live Resume</h2>
+    <ul>
+      <li>Video Editing (DaVinci Resolve)</li>
+      <li>Web Development (HTML, CSS, JS, React)</li>
+      <li>Cybersecurity Tools (Metasploit, Nmap, SQLMap)</li>
+      <li>Cloud Deployment (GitHub → Cloudflare)</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
